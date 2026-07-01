@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+tqdm
+python-docx
+sentence-transformers
+transformers
+scikit-learn
+torch
+psutil
