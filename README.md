@@ -1,7 +1,6 @@
 # Intelligent Candidate Discovery & Ranking System
 
-> **Sandbox (Streamlit):**  
-> [_Add your deployed Streamlit link here_](https://rankpilot.streamlit.app/)
+> [_**Sandbox (Streamlit):** _](https://rankpilot.streamlit.app/)
 
 ---
 
